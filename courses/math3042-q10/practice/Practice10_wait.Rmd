@@ -1,0 +1,115 @@
+---
+title: "Quiz 10, Part 2: Practice C (wait.csv)"
+author: Your Name
+output: html_notebook
+editor_options:
+  markdown:
+    wrap: 72
+---
+
+#### The data
+
+File `wait.csv`: 2000 support requests. Columns: `seconds` (waiting time, a number), `queue` ("Chat" or "Phone"), `tier` ("Free" or "Paid"). Let $X$ = the waiting time of one request, in seconds.
+
+Set the working directory to this folder first: Session > Set Working Directory > To Source File Location.
+
+#### Do This First
+
+- Type your name in the `author` field in the document headers above.
+- Run the first code chunk (immediately after this).
+
+```{r setup, include=FALSE}
+library(mosaic)
+```
+
+**For this quiz, show all your code using `include=TRUE`.**
+
+#### Q1
+Load the data. How many requests are in the file?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q2
+QQ plot of `seconds`. Is $X$ normally distributed? Can a $t$ confidence interval for $\mu$ be used with all 2000 requests? Give the reason.
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q3a
+Treat the 2000 requests as a sample. Use `t.test` to find a 95% confidence interval for the mean waiting time $\mu$. Round the limits to 2 decimals and write a one-sentence conclusion.
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q3b
+Find a 95% confidence interval for the mean waiting time of Free requests, and one for Paid requests. Do they overlap? Is there a significant difference?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q4
+Find a 99% confidence interval for the mean waiting time of Phone requests by the formula, without `t.test`.
+
+```{r}
+
+```
+
+**Answer:**
+
+$n = ??$
+
+$\overline{X} = ??$
+
+$s = ??$
+
+$t_{\alpha/2} = ??$
+
+Interval: ?? to ?? seconds
+
+
+#### Q5
+Now treat the file as the whole population: $\mu$ = the mean of the whole `seconds` column. Take one random sample of size $n = 12$. Is a $t$ confidence interval justified for this sample? Give the reason.
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q6
+Take 1000 random samples of size $n = 12$ (with `replace=TRUE`). For each, find the 95% confidence interval and check whether it contains $\mu$. Print a frequency table. Then repeat with $n = 40$. Do the counts agree with 95% confidence?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q7
+Build the 99% interval for Phone requests again, this time with `t.test`. Use `attr`, `paste0` and `cat` to print its conclusion as one sentence, with the level read from the interval.
+
+```{r}
+
+```
+
+**Answer**:
+

@@ -115,6 +115,12 @@
           "title": "Quiz 9",
           "subtitle": "the next lab quiz as one picture: the pile of sample results, confidence intervals for p, QQ plots",
           "description": "Quiz 9 built like an animated explainer: one picture, the pile of sample results, drawn from nothing and reused for everything. Four film-style animations, one short lesson per idea in the instructor's numbers (sampling distributions of p-hat and X-bar, the margin of error, the six lines of a confidence interval, the Central Limit Theorem, the QQ plot), the R for the posted Part 2 template, two mock quizzes and a know-cold sheet."
+        },
+        {
+          "id": "math3042-q10",
+          "title": "Quiz 10",
+          "subtitle": "the next lab quiz as one picture: confidence intervals for a mean, the t table, t.test in RStudio",
+          "description": "Quiz 10 continues Quiz 9's picture: your one sample mean, an arm reaching out each side, and the t table that says how long the arm must be when the pile's width is a guess. Three film-style animations and an interactive t table, one short lesson per idea in the instructor's numbers (the six lines of an interval for μ, reading the t table, z or t, raw data, the confidence level and n, sample size), the Lab 10 moves in RStudio for any data set, two mock quizzes and a know-cold sheet."
         }
       ]
     },

@@ -1442,5 +1442,6 @@ button.net6-pkt:hover { border-color: var(--rule-strong); }
 .film-caption .blue { color: var(--blue); font-weight: 600; }
 .film-caption .green { color: var(--green); font-weight: 600; }
 .film-caption .orange { color: #ffb454; font-weight: 600; }
+.film-caption .purple { color: #b197fc; font-weight: 600; }
 .film-scene { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 2px; }
 .film-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 4px 0 8px; font-size: 13px; color: var(--ink-2); }

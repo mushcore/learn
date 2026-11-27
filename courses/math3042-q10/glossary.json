@@ -1,0 +1,17 @@
+{
+  "confidence interval": "a range $\\bar{X} - E < \\mu < \\bar{X} + E$ built from one sample so that the method catches the true mean a stated share of the time; in this module's picture, the arm laid on the number line. See [The six lines](#/math3042-q10/ci-mean-six-lines).",
+  "margin of error": "$E$, the length of the arm each side of the sample mean: $E = t_{\\alpha/2} \\cdot s/\\sqrt{n}$ when σ is unknown, $E = z_{\\alpha/2} \\cdot \\sigma/\\sqrt{n}$ when σ is known. See [The six lines](#/math3042-q10/ci-mean-six-lines).",
+  "confidence level": "$1 - \\alpha$, the share of samples whose interval contains the true mean: 0.90, 0.95, 0.99. A higher level means a longer arm. See [Longer arm or shorter](#/math3042-q10/ci-level-and-n).",
+  "alpha": "$\\alpha = 1 -$ confidence level, the share of samples whose interval misses; it is the column of the t table (area in two tails). See [The t table](#/math3042-q10/t-table).",
+  "critical value|critical t value|critical t": "the number from the table that says how many widths the arm must reach: $t_{\\alpha/2}$ (row df = n − 1, column α) or $z_{\\alpha/2}$ (the bottom row). See [The t table](#/math3042-q10/t-table).",
+  "degrees of freedom|df": "df $= n - 1$ for a confidence interval for one mean; it picks the row of the t table and measures how good the guess s is. See [The t table](#/math3042-q10/t-table).",
+  "t-distribution|Student's t-distribution|t distribution": "the distribution of $t = (\\bar{X} - \\mu)/(s/\\sqrt{n})$: close to a standard normal but with more probability in the tails, with a slightly different shape for each n. See [Why t and not z](#/math3042-q10/why-t).",
+  "t table|t-table|Students' t-table": "the handout that lists critical t values: rows are df, columns are the area α in two tails; its bottom row is z. See [The t table](#/math3042-q10/t-table).",
+  "sample mean|X-bar": "$\\bar{X}$, the average of the sample's values; your one blue dot and the centre of the interval. See [From a list of numbers](#/math3042-q10/ci-from-raw-data).",
+  "sample standard deviation": "$s = \\sqrt{\\sum (x - \\bar{X})^2 / (n - 1)}$, the spread of your own sample, used as the guess for σ; on a calculator the key that divides by n − 1. See [From a list of numbers](#/math3042-q10/ci-from-raw-data).",
+  "population standard deviation": "$\\sigma$, the true spread of the whole population; when a question gives it, use z, not t. See [z or t?](#/math3042-q10/z-or-t).",
+  "standard error|standard error of the mean": "the width of the pile of sample means: $\\sigma/\\sqrt{n}$, or its guess $s/\\sqrt{n}$ when σ is unknown. See [Why t and not z](#/math3042-q10/why-t).",
+  "population mean": "$\\mu$, the true average of the whole population; the pink line, which is never seen in real life and is what the interval is trying to catch. See [The six lines](#/math3042-q10/ci-mean-six-lines).",
+  "t.test": "the R function that prints a confidence interval for a mean from a data vector: `t.test(x, conf.level = 0.95)$conf.int`. See [t.test](#/math3042-q10/r-t-test).",
+  "qt": "the R function for a critical t value: `qt(1 - alpha/2, df = n - 1)` gives the t with area 1 − α/2 to its left. See [The same interval by formula](#/math3042-q10/r-ci-by-formula)."
+}

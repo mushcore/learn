@@ -1,0 +1,115 @@
+---
+title: "Quiz 10, Part 2: Practice B (commute.csv)"
+author: Your Name
+output: html_notebook
+editor_options:
+  markdown:
+    wrap: 72
+---
+
+#### The data
+
+File `commute.csv`: 1500 students. Columns: `minutes` (travel time to campus, a number), `mode` ("Bus", "Car" or "SkyTrain"), `campus` ("Burnaby" or "Downtown"). Let $X$ = the travel time of one student, in minutes.
+
+Set the working directory to this folder first: Session > Set Working Directory > To Source File Location.
+
+#### Do This First
+
+- Type your name in the `author` field in the document headers above.
+- Run the first code chunk (immediately after this).
+
+```{r setup, include=FALSE}
+library(mosaic)
+```
+
+**For this quiz, show all your code using `include=TRUE`.**
+
+#### Q1
+Load the data. How many students are in the file, and what are the column names?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q2
+QQ plot of `minutes`. Is $X$ normally distributed? Can a $t$ confidence interval for $\mu$ still be used? Give the reason.
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q3
+Treat the 1500 students as a sample. Use `t.test` to find a 90% confidence interval for the mean travel time $\mu$. Round the limits to 2 decimals. Write the conclusion with the limits written by inline R code.
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q4
+Find the same 90% interval by the formula, without `t.test`.
+
+```{r}
+
+```
+
+**Answer:**
+
+$n = ??$
+
+$\overline{X} = ??$
+
+$s = ??$
+
+$t_{\alpha/2} = ??$
+
+Interval: ?? to ?? minutes
+
+
+#### Q5
+Find a 95% confidence interval for the mean travel time of each mode: Bus, Car and SkyTrain. Which pairs of intervals overlap? Is there a significant difference between any two modes?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q6
+Now treat the file as the whole population: $\mu$ = the mean of the whole `minutes` column. Take one random sample of size $n = 40$ and find its 95% confidence interval. Is the $t$ interval valid for this sample? Does it contain $\mu$?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q7
+Take 1000 random samples of size $n = 40$ (with `replace=TRUE`). For each, find the 95% confidence interval and check whether it contains $\mu$. Print a frequency table. Does it agree with 95% confidence?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q8
+Write a function `interpret.conf.int(data, var, unit, conf.level=0.95)` that returns the one-sentence conclusion. Use it for the mean travel time of students who drive (Car) at the 99% level.
+
+```{r}
+
+```
+
+**Answer**:
+

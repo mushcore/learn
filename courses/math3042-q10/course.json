@@ -1,0 +1,70 @@
+{
+  "lang": "r",
+  "title": "MATH 3042 Statistics · Quiz 10",
+  "subtitle": "The next lab quiz as one picture: an arm on a number line, the t table that says how long, and t.test in RStudio",
+  "description": "Quiz 10 built like an animated explainer, continuing Quiz 9's pile: your one sample mean, an arm reaching out each side, and the t table that says how long the arm must be when you have to guess the pile's width from your own data. Three film-style animations (why t is bigger than z, one interval built in six lines, forty arms against the truth), an interactive t table, one short lesson per idea in the instructor's numbers, the Lab 10 moves in RStudio for any data set, two mock quizzes in the real two-part format, and a one-page know-cold sheet.",
+  "intro": ":::quiz Quiz 10\n**In the lab session.** Part 1 is paper and pencil with a calculator (10 marks); Part 2 is RStudio (10 marks). The quiz is expected to cover confidence intervals for a population mean μ with the t table: lecture notes section 6.4 (pages 96 to 103), the confidence-interval practice problems 3 to 7, and the confidence-interval lab (`t.test`, `qt`). The formula sheet and the t table are expected to be handed out. Hypothesis testing is not expected. No makeups.\n:::",
+  "plan": {
+    "title": "The path to Quiz 10",
+    "steps": [
+      { "lesson": "one-picture", "note": "15 minutes: watch the three animations in order; everything else is this picture again" },
+      { "lesson": "start-here", "note": "5 minutes: the format, the four paper shapes, the RStudio moves, the shortest path" },
+      { "lesson": "ci-mean-six-lines", "note": "12 minutes: the six lines of a confidence interval for μ" },
+      { "lesson": "t-table", "note": "10 minutes: row n − 1, column α; the bottom row is z" },
+      { "lesson": "z-or-t", "note": "10 minutes: σ given means z, s from the sample means t; the condition line" },
+      { "lesson": "r-t-test", "note": "10 minutes: t.test, conf.level, and pulling out the two limits" },
+      { "lesson": "r-ci-by-formula", "note": "10 minutes: mean, sd, qt, for when t.test is not allowed" },
+      { "lesson": "part2-any-data", "note": "15 minutes: the Part 2 moves on data you have not seen, with three practice files" },
+      { "lesson": "ci-from-raw-data", "note": "10 minutes: x̄ and s from a short list, then the six lines" },
+      { "lesson": "ci-level-and-n", "note": "10 minutes: what the level and n do to the width; what 95% means" },
+      { "lesson": "sample-size-mean", "note": "8 minutes: the sample size for a target E, rounded up" },
+      { "lesson": "r-groups-and-overlap", "note": "10 minutes: one interval per group, and the overlap verdict" },
+      { "lesson": "r-sentence-in-notebook", "note": "8 minutes: the conclusion with its numbers, three ways" },
+      { "lesson": "r-coverage-loop", "note": "8 minutes: a thousand intervals in a loop" },
+      { "lesson": "why-t", "note": "8 minutes: why the arm is longer when the width is a guess" },
+      { "lesson": "mock-quiz-10-a", "note": "25 minutes timed: Part 1 on paper, Part 2 one slot at a time" },
+      { "lesson": "know-cold-q10", "note": "5 minutes: rewrite the six lines, the table rule and the R lines from memory" },
+      { "lesson": "mock-quiz-10-b", "note": "when there is time: new contexts, the same shapes" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Start here: one arm, one table",
+      "lessons": [
+        { "id": "one-picture", "title": "Everything on Quiz 10 is one arm on a number line", "file": "chapters/00-one-picture.md" },
+        { "id": "start-here", "title": "Quiz 10: the format, the marks, and the shortest path", "file": "chapters/01-start-here.md" }
+      ]
+    },
+    {
+      "title": "2. Part 1 on paper: a confidence interval for a mean",
+      "lessons": [
+        { "id": "ci-mean-six-lines", "title": "A confidence interval for μ in six lines", "file": "chapters/02-ci-mean-six-lines.md" },
+        { "id": "t-table", "title": "The t table: the row is n minus 1, the column is α", "file": "chapters/03-t-table.md" },
+        { "id": "why-t", "title": "Why t and not z: the width of the pile is a guess", "file": "chapters/04-why-t.md" },
+        { "id": "z-or-t", "title": "z or t? Read the question for σ or s", "file": "chapters/05-z-or-t.md" },
+        { "id": "ci-from-raw-data", "title": "From a list of numbers: get n, x̄ and s first", "file": "chapters/06-ci-from-raw-data.md" },
+        { "id": "ci-level-and-n", "title": "Longer arm or shorter: the confidence level, the sample size, and what 95% means", "file": "chapters/07-ci-level-and-n.md" },
+        { "id": "sample-size-mean", "title": "How many to sample: the size for a target margin of error", "file": "chapters/08-sample-size-mean.md" }
+      ]
+    },
+    {
+      "title": "3. Part 2 in RStudio",
+      "lessons": [
+        { "id": "r-t-test", "title": "t.test: the whole interval from one line of R", "file": "chapters/09-r-t-test.md" },
+        { "id": "r-ci-by-formula", "title": "The same interval by formula: mean, sd, qt", "file": "chapters/10-r-ci-by-formula.md" },
+        { "id": "r-groups-and-overlap", "title": "One interval per group: pick the rows, then t.test, then compare", "file": "chapters/11-r-groups-and-overlap.md" },
+        { "id": "r-coverage-loop", "title": "A thousand intervals in a loop: does 95% mean 95%?", "file": "chapters/12-r-coverage-loop.md" },
+        { "id": "r-sentence-in-notebook", "title": "The conclusion with its numbers: inline r code, paste0, and a small function", "file": "chapters/13-r-sentence-in-notebook.md" },
+        { "id": "part2-any-data", "title": "Part 2 on data you have never seen", "file": "chapters/14-part2-any-data.md" }
+      ]
+    },
+    {
+      "title": "4. Mock quizzes and the sheet",
+      "lessons": [
+        { "id": "mock-quiz-10-a", "title": "Mock Quiz 10 A: Part 1 on paper (10 marks), Part 2 in RStudio (10 marks)", "file": "chapters/15-mock-quiz-10-a.md" },
+        { "id": "mock-quiz-10-b", "title": "Mock Quiz 10 B: new contexts, the same shapes", "file": "chapters/16-mock-quiz-10-b.md" },
+        { "id": "know-cold-q10", "title": "Know cold for Quiz 10: six lines, one table, the R lines", "file": "chapters/17-know-cold-q10.md" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+---
+title: "Quiz 10, Part 2: Practice A (battery.csv)"
+author: Your Name
+output: html_notebook
+editor_options:
+  markdown:
+    wrap: 72
+---
+
+#### The data
+
+File `battery.csv`: 800 phones. Columns: `hours` (battery life, a number), `os` ("Android" or "iOS"), `size` ("Compact" or "Large"). Let $X$ = the battery life of one phone, in hours.
+
+Set the working directory to this folder first: Session > Set Working Directory > To Source File Location.
+
+#### Do This First
+
+- Type your name in the `author` field in the document headers above.
+- Run the first code chunk (immediately after this).
+
+```{r setup, include=FALSE}
+library(mosaic)
+```
+
+**For this quiz, show all your code using `include=TRUE`.**
+
+#### Q1
+Load the data. How many phones are in the file?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q2
+QQ plot of `hours`. Can a $t$ confidence interval for $\mu$ be used? Give the reason.
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q3a
+Treat the 800 phones as a sample. Use `t.test` to find a 95% confidence interval for the mean battery life $\mu$. Round the limits to 2 decimals and write a one-sentence conclusion.
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q3b
+Repeat Q3a at the 99% confidence level. Which interval is wider, and why?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q4
+Find the 95% confidence interval of Q3a again by the formula $\overline{X} \pm t_{\alpha/2} \cdot s/\sqrt{n}$. You may use `mean`, `sd` and `qt`, but do not use `t.test`.
+
+```{r}
+
+```
+
+**Answer:**
+
+$n = ??$
+
+$\overline{X} = ??$
+
+$s = ??$
+
+$t_{\alpha/2} = ??$
+
+Interval: ?? to ?? hours
+
+
+#### Q5
+Find a 95% confidence interval for the mean battery life of Android phones, and one for iOS phones. Do the two intervals overlap? What does that tell you?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q6
+Now treat the file as the whole population: $\mu$ = the mean of the whole `hours` column. Take one random sample of size $n = 10$ and find its 95% confidence interval. Does it contain $\mu$?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q7
+Take 1000 random samples of size $n = 10$ (with `replace=TRUE`). For each, find the 95% confidence interval and check whether it contains $\mu$. Print a frequency table. Does it agree with 95% confidence?
+
+```{r}
+
+```
+
+**Answer**:
+
+
+#### Q8
+Write the conclusion of Q3a again, with its two limits written by inline R code.
+
+**Answer**:
+
